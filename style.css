@@ -1,0 +1,62 @@
+.banner {
+  background-image: url("https://loremflickr.com/1200/400/nature");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+
+  padding: 180px 20px;      /* gives height */
+  color: white;
+  text-align: center;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+}
+
+.banner-content {
+  max-width: 700px;        /* width of the box */
+  margin: 0 auto;          /* centers the box */
+  padding: 20px 30px;      /* space inside the box */
+  border-radius: 8px;      /* optional rounded corners */
+  text-align: left;        /* left-align the text */
+  color: #404343;             /* darker text for readability */
+}
+
+body {
+  font-family: 'Inter', sans-serif;
+  color:#636262;
+}
+
+.banner-content h1 {
+  font-size: 40px;
+  font-weight: 600;
+  margin-bottom: 10px;
+  color: #fff;  /* white heading */
+}
+
+.banner-content p {
+  font-size: 25px;
+  font-weight: 500;
+  color: #eee; /* softer white */
+}
+
+.content {
+  max-width: 800px;
+  margin: 40px auto;
+  padding: 0 20px;
+  font-size: 18px;
+  line-height: 1.6;
+}
+
+a {
+  text-decoration: none;
+  background-color: rgb(229, 229, 228);
+  color: #333;
+  padding: 4px 8px;
+  border-radius: 4px;
+}
+
+a:hover {
+  background-color: rgb(195, 194, 194);
+}
